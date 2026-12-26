@@ -2,10 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- GOOGLE ADSENSE VERIFICATION: keep your existing AdSense snippet inside this <head>. Paste it directly below this comment, exactly once and unchanged. -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>COSVO — Universe Explorer | Explore Beyond the Universe</title>
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7942849822055450"
-     crossorigin="anonymous"></script>
 <meta name="description" content="COSVO is a space science platform: explore black holes, galaxies and planets, use free space calculators, take a cosmic quiz and read the Cosmic Library.">
 <meta name="theme-color" content="#030609">
 
@@ -15,7 +14,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" as="image" href="cosvo-logo.png">
 <meta name="application-name" content="COSVO"><meta name="apple-mobile-web-app-title" content="COSVO">
-<meta property="og:type" content="website"><meta property="og:site_name" content="COSVO"><meta property="og:title" content="COSVO — Universe Explorer | Explore Beyond the Universe"><meta property="og:description" content="Explore black holes, galaxies and planets, use free space calculators, take a cosmic quiz and try the Cosmic Sandbox."><meta property="og:image" content="cosvo-logo-original.png"><meta property="og:image:alt" content="COSVO logo: a white letter C on a blue background"><meta property="og:image:width" content="1932"><meta property="og:image:height" content="1932"><meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:site_name" content="COSVO"><meta property="og:title" content="COSVO — Universe Explorer | Explore Beyond the Universe"><meta property="og:description" content="Explore black holes, galaxies and planets, use free space calculators, take a cosmic quiz and try the Cosmic Sandbox."><link rel="canonical" href="https://cosvo-universe.github.io/"><meta property="og:url" content="https://cosvo-universe.github.io/"><meta property="og:image" content="https://cosvo-universe.github.io/cosvo-logo-original.png"><meta property="og:image:alt" content="COSVO logo: a white letter C on a blue background"><meta property="og:image:width" content="1932"><meta property="og:image:height" content="1932"><meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@300;400;500;700&display=swap">
 <style>
 :root{--bg:#030609;--bg2:#080d13;--cd:#0a1118;--c:#00ffff;--b:#087eff;--t:#fff;--m:#9ca3af;--l:rgba(0,255,255,.15);--fh:"Space Grotesk","Avenir Next","Segoe UI",system-ui,sans-serif;--fb:Inter,"Segoe UI",system-ui,sans-serif;--fn:Orbitron,"Segoe UI",system-ui,sans-serif;color-scheme:dark}
@@ -190,6 +189,14 @@ body.sbo{overflow:hidden}body.sbo #sky,body.sbo #neb{display:none}
 .fw .logo .lg{width:40px;height:40px}.sb-t .logo .lg{width:30px;height:30px}
 .lw{position:relative;width:108px;height:108px;display:grid;place-items:center}.lw .ob{position:absolute;inset:0;width:auto;height:auto}.lw .lg{position:relative;width:68px;height:68px}
 @media(max-width:480px){.bar .logo .lg{width:30px;height:30px}.bar .logo{letter-spacing:.3em;gap:8px}}
+footer{position:relative;margin-top:56px;border-top:0;background:linear-gradient(180deg,rgba(8,13,19,.55),rgba(3,6,9,.92));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--c),var(--b),transparent);opacity:.55}
+.fw{grid-template-columns:1fr}.fb p{margin-top:14px}.fb .btn{margin-top:18px}.fw a[href^=mailto]{overflow-wrap:anywhere}
+@media(min-width:620px){.fw{grid-template-columns:1fr 1fr}.fb{grid-column:1/-1}}
+@media(min-width:1000px){.fw{grid-template-columns:1.7fr 1fr 1fr 1.3fr}.fb{grid-column:auto}}
+@media(max-width:759px){.fw a:not(.logo):not(.btn){padding:11px 0}}
+.cp{text-align:center}
+.fw a.btn{display:inline-block;color:var(--c);padding:11px 22px}.fw a.btn:hover{color:#000}
 </style>
 </head>
 <body class="bt"><div id="ldr" aria-hidden="true"><div class="lw"><div class="ob"></div><img class="lg" src="cosvo-logo.png" alt="" width="68" height="68" decoding="async"></div><p>COSVO</p></div><div id="sp"></div><canvas id="neb" aria-hidden="true"></canvas><canvas id="sky" aria-hidden="true"></canvas>
@@ -197,12 +204,20 @@ body.sbo{overflow:hidden}body.sbo #sky,body.sbo #neb{display:none}
 <header><div class="bar">
 <a class="logo" href="#home" aria-label="COSVO home"><img class="lg" src="cosvo-logo.png" alt="" width="34" height="34" decoding="async">COSVO</a>
 <nav aria-label="Main"><button id="menu" aria-expanded="false" aria-controls="nl">Menu</button>
-<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#explore">Explorer</a></li><li><a href="#calc">Calculators</a></li><li><a href="#quiz">Quiz</a></li><li><a href="#library">Library</a></li><li><a href="#missions">Missions</a></li><li><a href="#sandbox">Cosmic Sandbox</a></li><li><a href="#about">About</a></li></ul></nav>
+<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#explore">Explorer</a></li><li><a href="#calc">Calculators</a></li><li><a href="#quiz">Quiz</a></li><li><a href="#library">Library</a></li><li><a href="#missions">Missions</a></li><li><a href="#sandbox">Cosmic Sandbox</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
 </div></header>
 <main id="app"></main>
-<footer><div class="fw"><div><a class="logo" href="#home"><img class="lg" src="cosvo-logo.png" alt="" width="40" height="40" decoding="async">COSVO</a><p>Explore Beyond the Universe. A space science education platform and the companion site to our YouTube channel.</p></div><nav aria-label="Footer"><p class="fh">EXPLORE</p><a href="#explore">Universe Explorer</a><a href="#calc">Space Calculators</a><a href="#quiz">Cosmic Quiz</a><a href="#library">Cosmic Library</a><a href="#missions">Space Missions</a><a href="#sandbox">Cosmic Sandbox</a></nav><div><p class="fh">COSVO</p><a href="#about">About COSVO</a><a id="fy" target="_blank" rel="noopener">YouTube channel</a></div></div><p class="cp">© <span id="yr"></span> COSVO. Educational content: figures are rounded and science keeps updating.</p></footer>
+<footer>
+<div class="fw">
+<div class="fb"><a class="logo" href="#home"><img class="lg" src="cosvo-logo.png" alt="" width="40" height="40" decoding="async">COSVO</a><p>Explore Beyond the Universe. COSVO is an educational space-science platform with interactive 3D exploration, calculators, a quiz and a library, and the companion website of our YouTube channel.</p><a class="btn o" id="fy" href="https://youtube.com/@cosvo_official" target="_blank" rel="noopener">Visit our YouTube channel</a></div>
+<nav aria-label="Explore COSVO"><p class="fh">EXPLORE</p><a href="#explore">Universe Explorer</a><a href="#calc">Space Calculators</a><a href="#quiz">Cosmic Quiz</a><a href="#library">Cosmic Library</a><a href="#missions">Space Missions</a><a href="#sandbox">Cosmic Sandbox</a></nav>
+<nav aria-label="Company and legal"><p class="fh">COMPANY</p><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a></nav>
+<div><p class="fh">CONNECT</p><a href="https://youtube.com/@cosvo_official" target="_blank" rel="noopener">YouTube: @cosvo_official</a><a href="mailto:contact.cosvo@gmail.com">contact.cosvo@gmail.com</a></div>
+</div>
+<p class="cp">© <span id="yr">2026</span> COSVO. All rights reserved. Educational content: figures are rounded and science keeps updating.</p>
+</footer>
 <script>
-const YT="https://www.youtube.com/"; // PLACEHOLDER: replace with the official COSVO channel URL
+const YT="https://youtube.com/@cosvo_official";
 const $=(s,r=document)=>r.querySelector(s);
 const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 
@@ -476,7 +491,7 @@ function article(a){const n=ART[(ART.indexOf(a)+1)%ART.length];$("#app").innerHT
 function missions(){const draw=k=>{$("#ml").innerHTML=MIS.filter(x=>k=="All"||x[2]==k).map(x=>`<div class="card"><div class="th mgb">${mk(x[0])}</div><span class="tag ${x[2]}">${x[2]}</span><h3 style="margin-top:12px">${x[0]}</h3><p style="color:#ddd">${x[1]}, ${x[3]}</p><p>${x[4]}</p></div>`).join("")};
 $("#app").innerHTML=`<div class="w"><h1>Space Missions</h1><p class="lead">Missions from NASA, ESA and ISRO. Statuses reflect information up to mid-2026; launch dates for upcoming missions change often, so check each agency's website.</p>${tabs(["All","Completed","Active","Upcoming"].map(x=>[x,x]),"All","mt")}<div class="g" id="ml" aria-live="polite"></div></div>`;draw("All");bind("mt",draw)}
 
-function about(){$("#app").innerHTML=`<div class="w art"><h1>About COSVO</h1><p>COSVO is a space science education platform and the companion site to our YouTube channel. Its goal is simple: help anyone explore astronomy, cosmology, black holes, galaxies, planets and space missions through tools they can use and articles they can trust.</p><h2 style="margin-top:34px">Our accuracy promise</h2><p>Every figure is rounded and sourced from mainstream science. Where something is unknown, such as dark matter or dark energy, we say so. Anything illustrative is labelled as such.</p><h2 style="margin-top:34px">What you can do here</h2><ul style="margin-left:20px"><li><a href="#explore">Explore seven cosmic topics</a></li><li><a href="#calc">Run five space calculators</a></li><li><a href="#quiz">Take the 20-question quiz</a></li><li><a href="#library">Read the Cosmic Library</a></li><li><a href="#missions">Browse NASA, ESA and ISRO missions</a></li></ul><p style="margin-top:28px"><a class="btn" href="${YT}" target="_blank" rel="noopener">Official YouTube channel</a></p></div>`}
+function about(){location.replace("about.html")}
 
 function quiz(){let q,i,s;const m=$("#app");
 const start=()=>{q=sh(QS);i=0;s=0;ask()};

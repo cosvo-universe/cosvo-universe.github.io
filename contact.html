@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Us | COSVO</title>
+<meta name="description" content="Contact COSVO with questions, corrections or feedback about our astronomy and space-science website. Email contact.cosvo@gmail.com.">
+<link rel="canonical" href="https://cosvo-universe.github.io/contact.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="COSVO"><meta property="og:title" content="Contact Us | COSVO"><meta property="og:description" content="Contact COSVO with questions, corrections or feedback about our astronomy and space-science website. Email contact.cosvo@gmail.com."><meta property="og:url" content="https://cosvo-universe.github.io/contact.html"><meta property="og:image" content="https://cosvo-universe.github.io/cosvo-logo-original.png">
+<meta name="theme-color" content="#030609">
+<link rel="icon" type="image/png" href="cosvo-logo.png"><link rel="apple-touch-icon" href="cosvo-logo.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="sk" href="#main">Skip to content</a>
+<header><div class="bar">
+<a class="logo" href="index.html#home" aria-label="COSVO home"><img class="lg" src="cosvo-logo.png" alt="" width="34" height="34" decoding="async">COSVO</a>
+<nav aria-label="Main"><button id="menu" aria-expanded="false" aria-controls="nl">Menu</button>
+<ul id="nl"><li><a href="index.html#home">Home</a></li><li><a href="index.html#explore">Explorer</a></li><li><a href="index.html#calc">Calculators</a></li><li><a href="index.html#quiz">Quiz</a></li><li><a href="index.html#library">Library</a></li><li><a href="index.html#missions">Missions</a></li><li><a href="index.html#sandbox">Cosmic Sandbox</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+</div></header>
+<main id="main" class="w page">
+<h1>Contact Us</h1>
+<p class="lead">Questions, corrections or ideas for a topic? We would like to hear from you. We read every message and aim to reply as soon as we can.</p>
+<div class="card"><h3>Email us directly</h3><p><a class="mail" href="mailto:contact.cosvo@gmail.com">contact.cosvo@gmail.com</a></p><p class="note">This link opens your email app. It works without the form below.</p></div>
+<div class="card" style="margin-top:16px"><h3>How the contact form works</h3><p>COSVO is a static website without a server of its own, so this form cannot receive messages by itself. When you press the button, it checks your details and prepares an email to contact.cosvo@gmail.com in <b>your own email app</b>. Nothing is sent until you press Send there. Prefer not to use the form? Just use the email link above.</p></div>
+<h2>Write your message</h2>
+<form class="card" id="cf" novalidate>
+<div class="fr"><div><label for="cn">Name</label><input id="cn" name="name" autocomplete="name" maxlength="80" required aria-describedby="e-cn"><p class="err" id="e-cn"></p></div>
+<div><label for="ce">Your email</label><input id="ce" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="e-ce"><p class="err" id="e-ce"></p></div></div>
+<label for="cs">Subject</label><input id="cs" name="subject" maxlength="120" required aria-describedby="e-cs"><p class="err" id="e-cs"></p>
+<label for="cm">Message <span class="note">(up to 1,200 characters)</span></label><textarea id="cm" name="message" maxlength="1200" required aria-describedby="e-cm"></textarea><p class="err" id="e-cm"></p>
+<input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p style="margin:14px 0 0;font-size:.88rem">We use what you send only to reply to you. See our <a href="privacy.html">Privacy Policy</a>.</p>
+<button class="btn" type="submit" id="cb" style="margin-top:14px">Prepare my email</button>
+<div class="out" id="st" role="status" aria-live="polite" hidden></div>
+</form>
+<noscript><p>The form needs JavaScript. Please use the email link above.</p></noscript>
+</main>
+<footer>
+<div class="fw">
+<div class="fb"><a class="logo" href="index.html#home"><img class="lg" src="cosvo-logo.png" alt="" width="40" height="40" decoding="async">COSVO</a><p>Explore Beyond the Universe. COSVO is an educational space-science platform with interactive 3D exploration, calculators, a quiz and a library, and the companion website of our YouTube channel.</p><a class="btn o" id="fy" href="https://youtube.com/@cosvo_official" target="_blank" rel="noopener">Visit our YouTube channel</a></div>
+<nav aria-label="Explore COSVO"><p class="fh">EXPLORE</p><a href="index.html#explore">Universe Explorer</a><a href="index.html#calc">Space Calculators</a><a href="index.html#quiz">Cosmic Quiz</a><a href="index.html#library">Cosmic Library</a><a href="index.html#missions">Space Missions</a><a href="index.html#sandbox">Cosmic Sandbox</a></nav>
+<nav aria-label="Company and legal"><p class="fh">COMPANY</p><a href="about.html">About Us</a><a href="contact.html" aria-current="page">Contact Us</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a></nav>
+<div><p class="fh">CONNECT</p><a href="https://youtube.com/@cosvo_official" target="_blank" rel="noopener">YouTube: @cosvo_official</a><a href="mailto:contact.cosvo@gmail.com">contact.cosvo@gmail.com</a></div>
+</div>
+<p class="cp">© <span id="yr">2026</span> COSVO. All rights reserved. Educational content: figures are rounded and science keeps updating.</p>
+</footer>
+<script src="site-config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

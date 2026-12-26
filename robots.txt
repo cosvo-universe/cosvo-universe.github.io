@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://cosvo-universe.github.io/sitemap.xml

@@ -23,11 +23,10 @@ a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 <p>We couldn't find what you were looking for. COSVO is a single-page site, so head back to mission control.</p>
 <a id="home" href="/">Back to COSVO</a>
 <script>
-// Project pages live at https://USER.github.io/<repo>/ ; custom domains live at "/".
-var seg=location.pathname.split("/").filter(Boolean)[0],
-    base=/\.github\.io$/.test(location.hostname)&&seg?"/"+seg+"/":"/";
+// https://cosvo-universe.github.io/ is served from the domain root. (For a /repo/ project site, set base to "/repo/".)
+var base="/";
 document.getElementById("home").href=base;
-document.getElementById("logo").src=base+"public/assets/cosvo-logo.png";
+document.getElementById("logo").src=base+"cosvo-logo.png";
 </script>
 <noscript><style>#logo{display:none}</style></noscript>
 </body>
